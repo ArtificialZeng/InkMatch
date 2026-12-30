@@ -1,0 +1,1 @@
+Shuffled gallery and query order, 400/400 decisions identical. Max absolute cost change 1.7763568394002505e-15

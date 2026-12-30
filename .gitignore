@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+.venv/
+.data/
+.DS_Store
+rerun/
+refit/
+explorer.html
+*.tmp
+build/
+dist/

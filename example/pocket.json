@@ -1,0 +1,5 @@
+{
+  "model": "pocket",
+  "gallery": {"bow":"bow.png", "gate":"gate.png", "diamond":"diamond.png"},
+  "queries": ["query.png", "diamond.png"]
+}

@@ -1,0 +1,7 @@
+seconds 19.704
+{
+  "hit": 385,
+  "assignment": 400,
+  "max_abs": 4.403109433309682e-08,
+  "top1_disagreements": 0
+}

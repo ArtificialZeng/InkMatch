@@ -1,0 +1,348 @@
+{
+  "n": 3200,
+  "episodes": 160,
+  "single": {
+    "hits": {
+      "ink": 2878,
+      "position": 2133,
+      "direction": 2699,
+      "smooth": 2757,
+      "polynomial": 2808
+    },
+    "by_alphabet": {
+      "Angelic": {
+        "n": 160,
+        "ink": 149,
+        "position": 131,
+        "direction": 145,
+        "smooth": 147,
+        "polynomial": 145
+      },
+      "Atemayar_Qelisayer": {
+        "n": 160,
+        "ink": 148,
+        "position": 124,
+        "direction": 142,
+        "smooth": 146,
+        "polynomial": 149
+      },
+      "Atlantean": {
+        "n": 160,
+        "ink": 146,
+        "position": 98,
+        "direction": 138,
+        "smooth": 134,
+        "polynomial": 140
+      },
+      "Aurek-Besh": {
+        "n": 160,
+        "ink": 155,
+        "position": 131,
+        "direction": 153,
+        "smooth": 151,
+        "polynomial": 152
+      },
+      "Avesta": {
+        "n": 160,
+        "ink": 135,
+        "position": 109,
+        "direction": 135,
+        "smooth": 132,
+        "polynomial": 136
+      },
+      "Ge_ez": {
+        "n": 160,
+        "ink": 138,
+        "position": 106,
+        "direction": 122,
+        "smooth": 130,
+        "polynomial": 131
+      },
+      "Glagolitic": {
+        "n": 160,
+        "ink": 154,
+        "position": 130,
+        "direction": 150,
+        "smooth": 151,
+        "polynomial": 149
+      },
+      "Gurmukhi": {
+        "n": 160,
+        "ink": 141,
+        "position": 91,
+        "direction": 134,
+        "smooth": 135,
+        "polynomial": 140
+      },
+      "Kannada": {
+        "n": 160,
+        "ink": 142,
+        "position": 89,
+        "direction": 125,
+        "smooth": 130,
+        "polynomial": 135
+      },
+      "Keble": {
+        "n": 160,
+        "ink": 157,
+        "position": 133,
+        "direction": 153,
+        "smooth": 155,
+        "polynomial": 155
+      },
+      "Malayalam": {
+        "n": 160,
+        "ink": 129,
+        "position": 88,
+        "direction": 129,
+        "smooth": 125,
+        "polynomial": 129
+      },
+      "Manipuri": {
+        "n": 160,
+        "ink": 141,
+        "position": 91,
+        "direction": 134,
+        "smooth": 134,
+        "polynomial": 139
+      },
+      "Mongolian": {
+        "n": 160,
+        "ink": 147,
+        "position": 123,
+        "direction": 142,
+        "smooth": 145,
+        "polynomial": 145
+      },
+      "Old_Church_Slavonic_(Cyrillic)": {
+        "n": 160,
+        "ink": 149,
+        "position": 112,
+        "direction": 146,
+        "smooth": 146,
+        "polynomial": 147
+      },
+      "Oriya": {
+        "n": 160,
+        "ink": 141,
+        "position": 87,
+        "direction": 123,
+        "smooth": 131,
+        "polynomial": 133
+      },
+      "Sylheti": {
+        "n": 160,
+        "ink": 142,
+        "position": 61,
+        "direction": 108,
+        "smooth": 121,
+        "polynomial": 130
+      },
+      "Syriac_(Serto)": {
+        "n": 160,
+        "ink": 139,
+        "position": 111,
+        "direction": 122,
+        "smooth": 128,
+        "polynomial": 136
+      },
+      "Tengwar": {
+        "n": 160,
+        "ink": 122,
+        "position": 91,
+        "direction": 109,
+        "smooth": 118,
+        "polynomial": 115
+      },
+      "Tibetan": {
+        "n": 160,
+        "ink": 147,
+        "position": 88,
+        "direction": 133,
+        "smooth": 142,
+        "polynomial": 146
+      },
+      "ULOG": {
+        "n": 160,
+        "ink": 156,
+        "position": 139,
+        "direction": 156,
+        "smooth": 156,
+        "polynomial": 156
+      }
+    },
+    "paired": {}
+  },
+  "assignment": {
+    "hits": {
+      "ink": 3080,
+      "position": 2372,
+      "direction": 2952,
+      "smooth": 2983,
+      "polynomial": 2986
+    },
+    "by_alphabet": {
+      "Angelic": {
+        "n": 160,
+        "ink": 154,
+        "position": 148,
+        "direction": 154,
+        "smooth": 154,
+        "polynomial": 152
+      },
+      "Atemayar_Qelisayer": {
+        "n": 160,
+        "ink": 158,
+        "position": 134,
+        "direction": 156,
+        "smooth": 158,
+        "polynomial": 156
+      },
+      "Atlantean": {
+        "n": 160,
+        "ink": 158,
+        "position": 112,
+        "direction": 157,
+        "smooth": 151,
+        "polynomial": 155
+      },
+      "Aurek-Besh": {
+        "n": 160,
+        "ink": 160,
+        "position": 153,
+        "direction": 154,
+        "smooth": 153,
+        "polynomial": 158
+      },
+      "Avesta": {
+        "n": 160,
+        "ink": 149,
+        "position": 119,
+        "direction": 147,
+        "smooth": 145,
+        "polynomial": 146
+      },
+      "Ge_ez": {
+        "n": 160,
+        "ink": 146,
+        "position": 119,
+        "direction": 134,
+        "smooth": 138,
+        "polynomial": 133
+      },
+      "Glagolitic": {
+        "n": 160,
+        "ink": 160,
+        "position": 139,
+        "direction": 160,
+        "smooth": 160,
+        "polynomial": 160
+      },
+      "Gurmukhi": {
+        "n": 160,
+        "ink": 152,
+        "position": 95,
+        "direction": 148,
+        "smooth": 150,
+        "polynomial": 148
+      },
+      "Kannada": {
+        "n": 160,
+        "ink": 154,
+        "position": 104,
+        "direction": 138,
+        "smooth": 136,
+        "polynomial": 139
+      },
+      "Keble": {
+        "n": 160,
+        "ink": 160,
+        "position": 146,
+        "direction": 160,
+        "smooth": 160,
+        "polynomial": 160
+      },
+      "Malayalam": {
+        "n": 160,
+        "ink": 144,
+        "position": 106,
+        "direction": 147,
+        "smooth": 136,
+        "polynomial": 137
+      },
+      "Manipuri": {
+        "n": 160,
+        "ink": 158,
+        "position": 105,
+        "direction": 151,
+        "smooth": 149,
+        "polynomial": 150
+      },
+      "Mongolian": {
+        "n": 160,
+        "ink": 156,
+        "position": 128,
+        "direction": 153,
+        "smooth": 155,
+        "polynomial": 155
+      },
+      "Old_Church_Slavonic_(Cyrillic)": {
+        "n": 160,
+        "ink": 160,
+        "position": 128,
+        "direction": 156,
+        "smooth": 158,
+        "polynomial": 158
+      },
+      "Oriya": {
+        "n": 160,
+        "ink": 148,
+        "position": 91,
+        "direction": 140,
+        "smooth": 146,
+        "polynomial": 144
+      },
+      "Sylheti": {
+        "n": 160,
+        "ink": 149,
+        "position": 63,
+        "direction": 117,
+        "smooth": 140,
+        "polynomial": 151
+      },
+      "Syriac_(Serto)": {
+        "n": 160,
+        "ink": 151,
+        "position": 118,
+        "direction": 145,
+        "smooth": 147,
+        "polynomial": 139
+      },
+      "Tengwar": {
+        "n": 160,
+        "ink": 150,
+        "position": 103,
+        "direction": 127,
+        "smooth": 137,
+        "polynomial": 137
+      },
+      "Tibetan": {
+        "n": 160,
+        "ink": 155,
+        "position": 109,
+        "direction": 150,
+        "smooth": 152,
+        "polynomial": 150
+      },
+      "ULOG": {
+        "n": 160,
+        "ink": 158,
+        "position": 152,
+        "direction": 158,
+        "smooth": 158,
+        "polynomial": 158
+      }
+    },
+    "paired": {}
+  }
+}

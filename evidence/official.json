@@ -1,0 +1,282 @@
+{
+  "n": 400,
+  "episodes": 20,
+  "single": {
+    "hits": {
+      "ink": 388,
+      "position": 296,
+      "direction": 373,
+      "smooth": 378,
+      "polynomial": 385,
+      "cnn": 373,
+      "fisher": 360
+    },
+    "by_alphabet": {
+      "Atlantean": {
+        "n": 40,
+        "ink": 40,
+        "position": 29,
+        "direction": 39,
+        "smooth": 38,
+        "polynomial": 38,
+        "cnn": 37,
+        "fisher": 37
+      },
+      "Ge_ez": {
+        "n": 40,
+        "ink": 39,
+        "position": 33,
+        "direction": 37,
+        "smooth": 38,
+        "polynomial": 39,
+        "cnn": 39,
+        "fisher": 38
+      },
+      "Glagolitic": {
+        "n": 40,
+        "ink": 39,
+        "position": 34,
+        "direction": 39,
+        "smooth": 39,
+        "polynomial": 38,
+        "cnn": 39,
+        "fisher": 39
+      },
+      "Gurmukhi": {
+        "n": 40,
+        "ink": 38,
+        "position": 22,
+        "direction": 34,
+        "smooth": 36,
+        "polynomial": 37,
+        "cnn": 35,
+        "fisher": 35
+      },
+      "Kannada": {
+        "n": 40,
+        "ink": 39,
+        "position": 28,
+        "direction": 37,
+        "smooth": 36,
+        "polynomial": 39,
+        "cnn": 35,
+        "fisher": 32
+      },
+      "Malayalam": {
+        "n": 40,
+        "ink": 40,
+        "position": 33,
+        "direction": 39,
+        "smooth": 39,
+        "polynomial": 40,
+        "cnn": 39,
+        "fisher": 40
+      },
+      "Manipuri": {
+        "n": 40,
+        "ink": 39,
+        "position": 26,
+        "direction": 38,
+        "smooth": 39,
+        "polynomial": 39,
+        "cnn": 37,
+        "fisher": 35
+      },
+      "Old_Church_Slavonic_(Cyrillic)": {
+        "n": 40,
+        "ink": 39,
+        "position": 36,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 39,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Tengwar": {
+        "n": 40,
+        "ink": 37,
+        "position": 28,
+        "direction": 34,
+        "smooth": 36,
+        "polynomial": 36,
+        "cnn": 35,
+        "fisher": 32
+      },
+      "Tibetan": {
+        "n": 40,
+        "ink": 38,
+        "position": 27,
+        "direction": 36,
+        "smooth": 37,
+        "polynomial": 40,
+        "cnn": 37,
+        "fisher": 32
+      }
+    },
+    "paired": {
+      "cnn": {
+        "gain_pp": 3.75,
+        "only_ink": 23,
+        "only_other": 8,
+        "group_bootstrap_95_pp": [
+          1.5,
+          6.0
+        ],
+        "group_sign_flip_p": 0.03125,
+        "groups": 10,
+        "mcnemar_exact_unclustered_p": 0.010673840530216694
+      },
+      "fisher": {
+        "gain_pp": 7.000000000000001,
+        "only_ink": 35,
+        "only_other": 7,
+        "group_bootstrap_95_pp": [
+          3.0,
+          11.0
+        ],
+        "group_sign_flip_p": 0.0234375,
+        "groups": 10,
+        "mcnemar_exact_unclustered_p": 1.5097200957825409e-05
+      }
+    }
+  },
+  "assignment": {
+    "hits": {
+      "ink": 398,
+      "position": 338,
+      "direction": 398,
+      "smooth": 398,
+      "polynomial": 400,
+      "cnn": 396,
+      "fisher": 398
+    },
+    "by_alphabet": {
+      "Atlantean": {
+        "n": 40,
+        "ink": 40,
+        "position": 34,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Ge_ez": {
+        "n": 40,
+        "ink": 40,
+        "position": 38,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Glagolitic": {
+        "n": 40,
+        "ink": 40,
+        "position": 35,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 38,
+        "fisher": 40
+      },
+      "Gurmukhi": {
+        "n": 40,
+        "ink": 40,
+        "position": 30,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Kannada": {
+        "n": 40,
+        "ink": 40,
+        "position": 34,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 38,
+        "fisher": 38
+      },
+      "Malayalam": {
+        "n": 40,
+        "ink": 40,
+        "position": 35,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Manipuri": {
+        "n": 40,
+        "ink": 40,
+        "position": 30,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Old_Church_Slavonic_(Cyrillic)": {
+        "n": 40,
+        "ink": 40,
+        "position": 37,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Tengwar": {
+        "n": 40,
+        "ink": 40,
+        "position": 33,
+        "direction": 40,
+        "smooth": 40,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      },
+      "Tibetan": {
+        "n": 40,
+        "ink": 38,
+        "position": 32,
+        "direction": 38,
+        "smooth": 38,
+        "polynomial": 40,
+        "cnn": 40,
+        "fisher": 40
+      }
+    },
+    "paired": {
+      "cnn": {
+        "gain_pp": 0.5,
+        "only_ink": 4,
+        "only_other": 2,
+        "group_bootstrap_95_pp": [
+          -1.0,
+          2.0
+        ],
+        "group_sign_flip_p": 1.0,
+        "groups": 10,
+        "mcnemar_exact_unclustered_p": 0.6875
+      },
+      "fisher": {
+        "gain_pp": 0.0,
+        "only_ink": 2,
+        "only_other": 2,
+        "group_bootstrap_95_pp": [
+          -1.5,
+          1.5
+        ],
+        "group_sign_flip_p": 1.0,
+        "groups": 10,
+        "mcnemar_exact_unclustered_p": 1.0
+      }
+    }
+  }
+}

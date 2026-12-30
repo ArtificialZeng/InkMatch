@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.npy binary
+*.npz binary
+*.f32 binary
+*.i4 binary
+# Preserve csv.writer output exactly for bytewise comparisons.
+*.csv -text whitespace=cr-at-eol

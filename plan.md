@@ -1,0 +1,10 @@
+# Local evaluation plan v1
+
+This is a local record, not an external preregistration. The published aggregate baseline numbers are known. No official or expanded accuracy has been computed for this implementation at selection. Input archives, schema, filenames, duplicate counts and source code have been inspected. Only the background split was used for algorithm development.
+
+* Primary outcome is per-query top-1 on the 400 original Omniglot within-alphabet trials. Choose the lowest of 20 costs with a fixed gallery. No other queries enter that cost. Compare with the published CNN (primary comparator) and Fisher scores (secondary). Count discordant decisions and estimate a paired difference interval resampling whole alphabets. Report exact sign flips of net wins per alphabet. No claim of statistical improvement if the evidence is inconclusive.
+* The fitted metric uses a regularized discriminant, then a second solve on the nearest three impostors, regularization 0.1. Background-only development on 26 eligible alphabets, 9 rounds each, seed 3391. The same development folds guided engineering decisions. No claim that these folds give an unbiased test estimate.
+* Diagnostic distances fixed at channels 11, 14, 41 and 56 (zero-based). They require no fitted metric. No selection among these may replace the primary result.
+* Secondary analysis allows a global one-to-one assignment. Apply the same Hungarian procedure to each method's own scores. This supplies extra information that is unavailable to the main task.
+* Replication within the dataset on 20 evaluation alphabets, eight rounds each, 20 classes sampled without replacement per round. Use seed 20261230. Remove all 800 original decoded images, permute the remaining drawings per character, and use disjoint pairs by round. The 6,400 files are distinct. This is a new sampling protocol on the same dataset. No CNN scores are available for this extension.
+* Report all results including errors. No gradient optimization, neural features, raw pen sequences or archived predictions in the recognizer or coefficient fitting. Coding was AI-assisted.

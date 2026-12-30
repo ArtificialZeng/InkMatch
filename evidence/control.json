@@ -1,0 +1,16 @@
+{
+  "ink": {
+    "n": 1600,
+    "original_gallery": 1507,
+    "fresh_gallery": 1465,
+    "only_original": 91,
+    "only_fresh": 49
+  },
+  "lite": {
+    "n": 1600,
+    "original_gallery": 1473,
+    "fresh_gallery": 1412,
+    "only_original": 130,
+    "only_fresh": 69
+  }
+}
