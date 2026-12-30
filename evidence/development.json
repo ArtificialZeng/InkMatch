@@ -1,0 +1,42 @@
+{
+  "episodes": 234,
+  "n": 4680,
+  "unique_files": 9360,
+  "sha256": "99892cf9233d328bfef874f0d3e9963150959c958efbc830d5bfcda3adaa9776",
+  "hits": {
+    "position": 3347,
+    "direction": 3942,
+    "smooth": 4073,
+    "polynomial": 4103,
+    "without_context": 4161,
+    "complete": 4205
+  },
+  "alphabet_hits": {
+    "Alphabet_of_the_Magi": 169,
+    "Anglo-Saxon_Futhorc": 177,
+    "Arcadian": 170,
+    "Armenian": 151,
+    "Asomtavruli_(Georgian)": 173,
+    "Balinese": 130,
+    "Bengali": 166,
+    "Braille": 93,
+    "Burmese_(Myanmar)": 171,
+    "Cyrillic": 174,
+    "Early_Aramaic": 164,
+    "Futurama": 171,
+    "Grantha": 156,
+    "Greek": 173,
+    "Gujarati": 162,
+    "Hebrew": 136,
+    "Japanese_(hiragana)": 171,
+    "Japanese_(katakana)": 167,
+    "Korean": 174,
+    "Latin": 171,
+    "Malay_(Jawi_-_Arabic)": 153,
+    "Mkhedruli_(Georgian)": 163,
+    "N_Ko": 178,
+    "Sanskrit": 155,
+    "Syriac_(Estrangelo)": 159,
+    "Tifinagh": 178
+  }
+}

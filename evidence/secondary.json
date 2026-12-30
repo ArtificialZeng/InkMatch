@@ -1,0 +1,32 @@
+{
+  "geometric_vs_cnn": {
+    "gain_pp": 3.0,
+    "only_ink": 23,
+    "only_other": 11,
+    "group_bootstrap_95_pp": [
+      0.75,
+      5.5
+    ],
+    "group_sign_flip_p": 0.0703125,
+    "groups": 10,
+    "mcnemar_exact_unclustered_p": 0.05761267291381955
+  },
+  "main_vs_geometric": {
+    "gain_pp": 0.75,
+    "only_ink": 7,
+    "only_other": 4,
+    "group_bootstrap_95_pp": [
+      -1.0,
+      2.25
+    ],
+    "group_sign_flip_p": 0.5625,
+    "groups": 10,
+    "mcnemar_exact_unclustered_p": 0.548828125
+  },
+  "agreement_counts": {
+    "11": 365,
+    "10": 23,
+    "01": 8,
+    "00": 4
+  }
+}

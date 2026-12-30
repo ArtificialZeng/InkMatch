@@ -1,0 +1,26 @@
+{
+  "omni_background.zip": {
+    "sha256": "ad41ab679c8b5d90b271ef46be6987cc81211774a695c29dcc5367b2b26ee640",
+    "url": "https://raw.githubusercontent.com/brendenlake/omniglot/master/python/images_background.zip"
+  },
+  "episodes.zip": {
+    "sha256": "437c1eeab0af8484112e1b4cc0f3d541ec727f7c47b9b202da738af9dfd6c325",
+    "url": "https://raw.githubusercontent.com/brendenlake/omniglot/master/python/one-shot-classification/all_runs.zip"
+  },
+  "omni_eval.zip": {
+    "sha256": "1f61a8f3366785b057fc117d9228e78a16e3d976c8953b2a10fcc74cf0609cee",
+    "url": "https://raw.githubusercontent.com/brendenlake/omniglot/master/python/images_evaluation.zip"
+  },
+  "cnn.npz": {
+    "sha256": "f107f44c8099e5965bcb20f50f42a9387ad2b34378126dc1a739be1e66fbd7af",
+    "url": "https://media.githubusercontent.com/media/Trinkle23897/beating-neural-nets/bbf62bc062c414a93d293769867ca0a9adfae2ae/four-cv-tasks/predictions/omni/cnn.npz"
+  },
+  "pred.npz": {
+    "sha256": "f32f6cb02e469555fb4cda19c69b88f25865592fa5201853c985213e9fb05940",
+    "url": "https://media.githubusercontent.com/media/Trinkle23897/beating-neural-nets/bbf62bc062c414a93d293769867ca0a9adfae2ae/four-cv-tasks/predictions/omni/pred.npz"
+  },
+  "labels.npz": {
+    "sha256": "901be93d5bbde96b0c436284b76fc6b1fc4525d3ef791438683b0f8c0b49423c",
+    "url": "https://media.githubusercontent.com/media/Trinkle23897/beating-neural-nets/bbf62bc062c414a93d293769867ca0a9adfae2ae/four-cv-tasks/predictions/labels.npz"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "platform": "Apple M3 Max, macOS, arm64",
+  "python": "3.13.5",
+  "compiler": "Apple clang 21.0.0",
+  "first_run_cv2": "opencv-python 4.13.0.92",
+  "second_run_cv2": "opencv-python-headless 4.13.0.92",
+  "second_run": "fresh Python venv, same machine, same C++ binary and fixed coefficients",
+  "official_cost_count": 8000,
+  "official_cost_max_abs_change": 0.0,
+  "official_csv_identical": true,
+  "official_json_identical": true,
+  "lite_check_max_abs_change_vs_cpp": 4.403109433309682e-08,
+  "lite_top1_disagreement": 0,
+  "permutation_top1_disagreement": 0,
+  "third_party_replication": false
+}
