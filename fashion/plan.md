@@ -1,0 +1,5 @@
+# Transfer to clothing, selection record
+
+Evaluate a different non-neural method in the same code-only setting. Use the 60,000 official training examples and produce 10,000 fixed predictions before reading the test labels for scoring. Primary metric is single-image top-1. The comparison targets are the archived CNN and Fisher classifiers at 94.77% and 93.61%. Recount those separately. Do not change the recipe after seeing test performance. Save a negative result too.
+
+On 9,000 training examples and a 3,000-example validation slice (first 12,000 after NumPy default_rng(34119) permutation), six corrected reflection configurations yielded 2,790, 2,786, 2,789, 2,778, 2,796 and 2,792 correct. Select the fifth, a sum of polynomial kernels of degrees 4,6,6,12 with weights 0.30,0.10,0.35,0.25 and ridge 0.10. Earlier non-reflected runs had at most 2,790 correct. An initial reflection implementation mishandled flat gradients and was discarded after a symmetry check failed. The locked implementation uses an explicit involution in feature space. All aggregates in this paragraph concern the training partition.
