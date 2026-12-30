@@ -1,0 +1,126 @@
+{
+  "all": {
+    "n": 1880,
+    "pocket": 1660,
+    "ink": 1673,
+    "polynomial": 1610
+  },
+  "accepted": {
+    "n": 1539,
+    "pocket": 1473,
+    "ink": 1470,
+    "polynomial": 1450
+  },
+  "review": {
+    "n": 341,
+    "pocket": 187,
+    "ink": 203,
+    "polynomial": 160
+  },
+  "only_pocket": 25,
+  "only_ink": 38,
+  "by_alphabet": {
+    "Angelic": {
+      "n": 40,
+      "pocket": 35,
+      "ink": 35,
+      "polynomial": 35
+    },
+    "Atemayar_Qelisayer": {
+      "n": 80,
+      "pocket": 71,
+      "ink": 72,
+      "polynomial": 68
+    },
+    "Aurek-Besh": {
+      "n": 80,
+      "pocket": 78,
+      "ink": 79,
+      "polynomial": 77
+    },
+    "Avesta": {
+      "n": 80,
+      "pocket": 65,
+      "ink": 65,
+      "polynomial": 68
+    },
+    "Glagolitic": {
+      "n": 140,
+      "pocket": 128,
+      "ink": 128,
+      "polynomial": 128
+    },
+    "Gurmukhi": {
+      "n": 140,
+      "pocket": 117,
+      "ink": 120,
+      "polynomial": 114
+    },
+    "Kannada": {
+      "n": 100,
+      "pocket": 82,
+      "ink": 86,
+      "polynomial": 76
+    },
+    "Keble": {
+      "n": 80,
+      "pocket": 77,
+      "ink": 80,
+      "polynomial": 76
+    },
+    "Malayalam": {
+      "n": 160,
+      "pocket": 139,
+      "ink": 141,
+      "polynomial": 133
+    },
+    "Manipuri": {
+      "n": 80,
+      "pocket": 69,
+      "ink": 70,
+      "polynomial": 67
+    },
+    "Mongolian": {
+      "n": 120,
+      "pocket": 108,
+      "ink": 106,
+      "polynomial": 107
+    },
+    "Old_Church_Slavonic_(Cyrillic)": {
+      "n": 140,
+      "pocket": 133,
+      "ink": 133,
+      "polynomial": 133
+    },
+    "Oriya": {
+      "n": 300,
+      "pocket": 246,
+      "ink": 250,
+      "polynomial": 229
+    },
+    "Sylheti": {
+      "n": 100,
+      "pocket": 89,
+      "ink": 87,
+      "polynomial": 83
+    },
+    "Syriac_(Serto)": {
+      "n": 60,
+      "pocket": 52,
+      "ink": 51,
+      "polynomial": 49
+    },
+    "Tibetan": {
+      "n": 100,
+      "pocket": 95,
+      "ink": 94,
+      "polynomial": 90
+    },
+    "ULOG": {
+      "n": 80,
+      "pocket": 76,
+      "ink": 76,
+      "polynomial": 77
+    }
+  }
+}

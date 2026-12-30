@@ -2,19 +2,19 @@
 <title>InkMatch · 400 道手写字挑战</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#192e33;font:15px/1.6 'PingFang SC',system-ui,sans-serif}main{max-width:1080px;margin:0 auto;padding:30px 26px}header,.row,nav{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
-header{border-bottom:2px solid;padding-bottom:12px}header b{font:bold 23px Georgia;letter-spacing:-.5px}small,header span,footer{color:#516569;font-size:13px}h1{font-size:clamp(25px,3.4vw,37px);letter-spacing:-1px;line-height:1.2;margin:26px 0 10px}p{margin:7px 0}button,select{font:inherit;color:inherit;padding:7px 13px;border:1px solid #b6c7c2;background:white;border-radius:7px;cursor:pointer}button:hover,select:hover{border-color:#006b58;background:#edf7f2}button:focus-visible{outline:3px solid #128577}button.primary{background:#006a5b;color:white;border-color:#006a5b}#scores{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:24px 0 18px}#scores div{border-top:2px solid #96aaa9;padding:8px 0}#scores div:first-child{border-color:#007965;color:#006758}#scores b{font-size:29px;display:block;letter-spacing:-.6px;font-variant-numeric:tabular-nums}nav{background:#eeede6;padding:12px;border-radius:10px;margin:14px 0}#quiz{display:grid;grid-template-columns:1fr 3.6fr;align-items:start;gap:18px}#target{text-align:center;position:sticky;top:10px}#target img{width:100%;border-radius:10px;border:1px solid #c6d3ce;display:block;margin:6px 0 10px}#answers{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}#answers button{padding:5px;display:flex;align-items:center;justify-content:center;position:relative;height:clamp(65px,8.7vw,95px);border-color:#d3dbd7}#answers button:hover{border:2px solid #00816e}#answers button span{position:absolute;top:3px;left:6px;font-size:12px;color:#566b70}#answers img{max-width:82%;max-height:100%;object-fit:contain}#answers .yes{border:3px solid #00836b;background:#ecfaf4}#answers .no{border:3px solid #af4926;background:#fff0e7}#response{font-size:15px;margin-top:13px;font-weight:500;word-break:break-word}#details{padding:12px 0 20px;border-bottom:1px solid #b4c1c0;min-height:62px}#details b{color:#006a5b}#details .miss{color:#a74219}aside{display:grid;grid-template-columns:1fr 1fr;gap:24px}h2{font-size:18px;margin:18px 0 4px}footer{margin:18px 0 8px}a{color:#006758}#pos{font-variant-numeric:tabular-nums}#abc{overflow-wrap:anywhere}
+header{border-bottom:2px solid;padding-bottom:12px}header b{font:bold 23px Georgia;letter-spacing:-.5px}small,header span,footer{color:#516569;font-size:13px}h1{font-size:clamp(25px,3.4vw,37px);letter-spacing:-1px;line-height:1.2;margin:26px 0 10px}p{margin:7px 0}button,select{font:inherit;color:inherit;padding:7px 13px;border:1px solid #b6c7c2;background:white;border-radius:7px;cursor:pointer}button:hover,select:hover{border-color:#006b58;background:#edf7f2}button:focus-visible{outline:3px solid #128577}button.primary{background:#006a5b;color:white;border-color:#006a5b}#scores{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:24px 0 18px}#scores div{border-top:2px solid #96aaa9;padding:8px 0}#scores div:first-child{border-color:#007965;color:#006758}#scores b{font-size:29px;display:block;letter-spacing:-.6px;font-variant-numeric:tabular-nums}nav{background:#eeede6;padding:12px;border-radius:10px;margin:14px 0}#quiz{display:grid;grid-template-columns:1fr 3.6fr;align-items:start;gap:18px}#target{text-align:center;position:sticky;top:10px}#target img{width:100%;border-radius:10px;border:1px solid #c6d3ce;display:block;margin:6px 0 10px}#answers{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}#answers button{padding:5px;display:flex;align-items:center;justify-content:center;position:relative;height:clamp(65px,8.7vw,95px);border-color:#d3dbd7}#answers button:hover{border:2px solid #00816e}#answers button span{position:absolute;top:3px;left:6px;font-size:12px;color:#566b70}#answers img{max-width:82%;max-height:100%;object-fit:contain}#answers .yes{border:3px solid #00836b;background:#ecfaf4}#answers .no{border:3px solid #af4926;background:#fff0e7}#response{font-size:15px;margin-top:13px;font-weight:500;word-break:break-word}#details{padding:12px 0 20px;border-bottom:1px solid #b4c1c0;min-height:62px}#details b{color:#006a5b}#details .miss{color:#a74219}aside{display:grid;grid-template-columns:1fr 1fr;gap:24px}h2{font-size:18px;margin:18px 0 4px}footer{margin:18px 0 8px}a{color:#006758}#pos{font-variant-numeric:tabular-nums}#abc{overflow-wrap:anywhere}
 @media(max-width:660px){main{padding:15px 12px}#scores{grid-template-columns:repeat(2,1fr);gap:8px}#scores b{font-size:23px}#quiz{grid-template-columns:1fr;gap:10px}#target{position:static;display:grid;grid-template-columns:104px 1fr;align-items:center;gap:12px}#target img{margin:0}#answers{grid-template-columns:repeat(4,1fr);gap:5px}#answers button span{font-size:10px;top:0;left:3px}aside{display:block}nav{padding:8px}select{max-width:100%}button{padding:5px 10px}}
 </style>
 <main><header><b>InkMatch</b><span>OMNIGLOT　 /　20 选 1　 /　原题回放</span></header>
 <h1>只看一张样本，你能认出同一个字吗？</h1>
-<p>每题给出一个手写字和 20 张参考图。点选最像的一张，再看四种方法各自选了什么。</p>
-<div id="scores"><div>InkMatch 主方法<b>97.00%</b><small>388 / 400　·　136 个系数</small></div><div>Lite 几何版<b>96.25%</b><small>385 / 400　·　无权重文件</small></div><div>翁家翌 CNN<b>93.25%</b><small>373 / 400　·　公开预测</small></div><div>翁家翌 Fisher<b>90.00%</b><small>360 / 400　·　公开预测</small></div></div>
-<nav><select id="filter" aria-label="筛选题目"><option value="all">全部 400 题</option><option value="wins">主方法对，CNN 错 · 23 题</option><option value="losses">CNN 对，主方法错 · 8 题</option><option value="both">两者都错 · 4 题</option><option value="errors">主方法的全部错题 · 12 题</option></select>
+<p>每题给出一个手写字和 20 张参考图。点选最像的一张，再看五种方法各自选了什么。</p>
+<div id="scores"><div>Pocket 压缩版<b>97.25%</b><small>389 / 400　·　8 字节系数</small></div><div>完整版<b>97.00%</b><small>388 / 400　·　136 个系数</small></div><div>Lite 几何版<b>96.25%</b><small>385 / 400　·　无权重文件</small></div><div>翁家翌 CNN<b>93.25%</b><small>373 / 400　·　公开预测</small></div><div>翁家翌 Fisher<b>90.00%</b><small>360 / 400　·　公开预测</small></div></div>
+<nav><select id="filter" aria-label="筛选题目"><option value="all">全部 400 题</option><option value="wins">Pocket 对，CNN 错 · 22 题</option><option value="losses">CNN 对，Pocket 错 · 6 题</option><option value="both">两者都错 · 5 题</option><option value="errors">Pocket 全部错题 · 11 题</option><option value="review">Pocket 建议复核 · 28 题</option></select>
 <div class="row"><button id="prev">上一题</button><span id="pos"></span><button id="next">下一题</button><button id="random">随机</button></div></nav>
 <div id="quiz"><div id="target"><img id="test" alt="待识别字形"><div><b id="abc"></b><br><small id="code"></small><p><button id="show" class="primary">揭晓答案</button></p><div id="response" aria-live="polite"></div></div></div><div id="answers"></div></div>
 <div id="details" class="row" aria-live="polite"></div>
-<aside><section><h2>程序怎样认字？</h2><p>把笔画缩成细线，选取 88 个位置，记录附近的笔画方向。程序允许弯曲和伸缩，再比较两幅图还差多少。主方法还会用参考字之间的相似度修正分数。</p></section>
-<section><h2>换一批字迹会怎样？</h2><p>从相同数据集剔除原题的 800 张图，在 20 套文字上重抽 3,200 题，主方法答对 2,878 题（89.94%）。这批题没有 CNN 对照。上面的 97% 仅适用于原题。</p></section></aside>
+<aside><section><h2>程序怎样认字？</h2><p>把笔画缩成细线，选取 88 个位置，记录附近的笔画方向。程序允许弯曲和伸缩，再比较两幅图还差多少。压缩版和完整版还会用参考字之间的相似度修正分数。</p></section>
+<section><h2>换一批字迹会怎样？</h2><p>另抽 1,880 道未用过这些字迹的新题，Pocket 答对 1,660 题（88.30%）。按预设阈值交出 341 题复核，余下 1,539 题答对 1,473 题（95.71%）。新题没有 CNN 对照。</p></section></aside>
 <footer>本页离线回放单题预测，不上传数据。按钮编号从 1 开始，CSV 索引从 0 开始。题图来自 <a href="https://github.com/brendenlake/omniglot">Lake 等的 Omniglot</a>，对照来自 <a href="https://github.com/Trinkle23897/beating-neural-nets/tree/bbf62bc062c414a93d293769867ca0a9adfae2ae/four-cv-tasks">翁家翌归档</a>。不含整组一一配对成绩。</footer>
 </main>
 <script>
@@ -23,7 +23,7 @@ const el=id=>document.getElementById(id), pad=i=>String(i).padStart(2,'0');
 let list=[],pos=0,revealed=false;
 function choose(){
  const f=el('filter').value;
- list=rows.map((_,i)=>i).filter(i=>{let [a,y,p,l,c]=rows[i];return {all:true,wins:p==y&&c!=y,losses:p!=y&&c==y,both:p!=y&&c!=y,errors:p!=y}[f]});
+ list=rows.map((_,i)=>i).filter(i=>{let [a,y,r,p,v,l,c]=rows[i];return {all:true,wins:p==y&&c!=y,losses:p!=y&&c==y,both:p!=y&&c!=y,errors:p!=y,review:r==1}[f]});
  pos=0;draw();
 }
 function draw(){
@@ -45,13 +45,13 @@ function draw(){
 }
 function reveal(chosen){
  if(revealed)return;
- revealed=true;const [a,y,...methods]=rows[list[pos]], buttons=el('answers').children;
+ revealed=true;const [a,y,r,...methods]=rows[list[pos]], buttons=el('answers').children;
  buttons[y].className='yes';
  if(chosen>=0&&chosen!=y)buttons[chosen].className='no';
  el('response').textContent=(chosen<0?'答案':chosen==y?'答对了！答案':'你选了 '+pad(chosen+1)+'，答案')+'是 '+pad(y+1);
  el('show').textContent='继续下一题';
  el('details').replaceChildren();
- methods.forEach((k,i)=>{const b=document.createElement('b');b.textContent=['主方法','Lite','CNN','Fisher'][i]+'　'+pad(k+1)+(k==y?'　✓':'　×');if(k!=y)b.className='miss';el('details').appendChild(b)});
+ methods.forEach((k,i)=>{const b=document.createElement('b');b.textContent=[r?'Pocket（需复核）':'Pocket','完整版','Lite','CNN','Fisher'][i]+'　'+pad(k+1)+(k==y?'　✓':'　×');if(k!=y)b.className='miss';el('details').appendChild(b)});
 }
 function advance(n){pos=(pos+n+list.length)%list.length;draw()}
 el('prev').onclick=()=>advance(-1);el('next').onclick=()=>advance(1);

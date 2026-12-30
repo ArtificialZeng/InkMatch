@@ -1,0 +1,99 @@
+{
+  "all": {
+    "n": 400,
+    "pocket": 389,
+    "ink": 388,
+    "polynomial": 385,
+    "portable": 389
+  },
+  "accepted": {
+    "n": 372,
+    "pocket": 372,
+    "ink": 372,
+    "polynomial": 369,
+    "portable": 372
+  },
+  "review": {
+    "n": 28,
+    "pocket": 17,
+    "ink": 16,
+    "polynomial": 16,
+    "portable": 17
+  },
+  "only_pocket": 2,
+  "only_ink": 1,
+  "by_alphabet": {
+    "Atlantean": {
+      "n": 40,
+      "pocket": 40,
+      "ink": 40,
+      "polynomial": 38,
+      "portable": 40
+    },
+    "Ge_ez": {
+      "n": 40,
+      "pocket": 39,
+      "ink": 39,
+      "polynomial": 39,
+      "portable": 39
+    },
+    "Glagolitic": {
+      "n": 40,
+      "pocket": 39,
+      "ink": 39,
+      "polynomial": 38,
+      "portable": 39
+    },
+    "Gurmukhi": {
+      "n": 40,
+      "pocket": 37,
+      "ink": 38,
+      "polynomial": 37,
+      "portable": 37
+    },
+    "Kannada": {
+      "n": 40,
+      "pocket": 39,
+      "ink": 39,
+      "polynomial": 39,
+      "portable": 39
+    },
+    "Malayalam": {
+      "n": 40,
+      "pocket": 40,
+      "ink": 40,
+      "polynomial": 40,
+      "portable": 40
+    },
+    "Manipuri": {
+      "n": 40,
+      "pocket": 39,
+      "ink": 39,
+      "polynomial": 39,
+      "portable": 39
+    },
+    "Old_Church_Slavonic_(Cyrillic)": {
+      "n": 40,
+      "pocket": 40,
+      "ink": 39,
+      "polynomial": 39,
+      "portable": 40
+    },
+    "Tengwar": {
+      "n": 40,
+      "pocket": 37,
+      "ink": 37,
+      "polynomial": 36,
+      "portable": 37
+    },
+    "Tibetan": {
+      "n": 40,
+      "pocket": 39,
+      "ink": 38,
+      "polynomial": 40,
+      "portable": 39
+    }
+  },
+  "port_disagreements": 0,
+  "port_review_disagreements": 0
+}

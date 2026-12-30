@@ -1,0 +1,144 @@
+{
+  "all": {
+    "n": 3200,
+    "pocket": 2864,
+    "ink": 2878,
+    "polynomial": 2808
+  },
+  "accepted": {
+    "n": 2750,
+    "pocket": 2614,
+    "ink": 2613,
+    "polynomial": 2588
+  },
+  "review": {
+    "n": 450,
+    "pocket": 250,
+    "ink": 265,
+    "polynomial": 220
+  },
+  "only_pocket": 34,
+  "only_ink": 48,
+  "by_alphabet": {
+    "Angelic": {
+      "n": 160,
+      "pocket": 143,
+      "ink": 149,
+      "polynomial": 145
+    },
+    "Atemayar_Qelisayer": {
+      "n": 160,
+      "pocket": 150,
+      "ink": 148,
+      "polynomial": 149
+    },
+    "Atlantean": {
+      "n": 160,
+      "pocket": 147,
+      "ink": 146,
+      "polynomial": 140
+    },
+    "Aurek-Besh": {
+      "n": 160,
+      "pocket": 154,
+      "ink": 155,
+      "polynomial": 152
+    },
+    "Avesta": {
+      "n": 160,
+      "pocket": 139,
+      "ink": 135,
+      "polynomial": 136
+    },
+    "Ge_ez": {
+      "n": 160,
+      "pocket": 137,
+      "ink": 138,
+      "polynomial": 131
+    },
+    "Glagolitic": {
+      "n": 160,
+      "pocket": 153,
+      "ink": 154,
+      "polynomial": 149
+    },
+    "Gurmukhi": {
+      "n": 160,
+      "pocket": 139,
+      "ink": 141,
+      "polynomial": 140
+    },
+    "Kannada": {
+      "n": 160,
+      "pocket": 141,
+      "ink": 142,
+      "polynomial": 135
+    },
+    "Keble": {
+      "n": 160,
+      "pocket": 156,
+      "ink": 157,
+      "polynomial": 155
+    },
+    "Malayalam": {
+      "n": 160,
+      "pocket": 132,
+      "ink": 129,
+      "polynomial": 129
+    },
+    "Manipuri": {
+      "n": 160,
+      "pocket": 138,
+      "ink": 141,
+      "polynomial": 139
+    },
+    "Mongolian": {
+      "n": 160,
+      "pocket": 146,
+      "ink": 147,
+      "polynomial": 145
+    },
+    "Old_Church_Slavonic_(Cyrillic)": {
+      "n": 160,
+      "pocket": 147,
+      "ink": 149,
+      "polynomial": 147
+    },
+    "Oriya": {
+      "n": 160,
+      "pocket": 135,
+      "ink": 141,
+      "polynomial": 133
+    },
+    "Sylheti": {
+      "n": 160,
+      "pocket": 141,
+      "ink": 142,
+      "polynomial": 130
+    },
+    "Syriac_(Serto)": {
+      "n": 160,
+      "pocket": 139,
+      "ink": 139,
+      "polynomial": 136
+    },
+    "Tengwar": {
+      "n": 160,
+      "pocket": 124,
+      "ink": 122,
+      "polynomial": 115
+    },
+    "Tibetan": {
+      "n": 160,
+      "pocket": 146,
+      "ink": 147,
+      "polynomial": 146
+    },
+    "ULOG": {
+      "n": 160,
+      "pocket": 157,
+      "ink": 156,
+      "polynomial": 156
+    }
+  }
+}
