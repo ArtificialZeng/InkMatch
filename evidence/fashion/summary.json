@@ -1,0 +1,70 @@
+{
+  "n": 10000,
+  "hits": {
+    "kernel": 9501,
+    "cnn": 9477,
+    "fisher": 9361
+  },
+  "paired": {
+    "cnn": {
+      "only_kernel": 215,
+      "only_other": 191
+    },
+    "fisher": {
+      "only_kernel": 293,
+      "only_other": 153
+    }
+  },
+  "by_class": {
+    "0": {
+      "kernel": 907,
+      "cnn": 909,
+      "fisher": 891
+    },
+    "1": {
+      "kernel": 988,
+      "cnn": 992,
+      "fisher": 988
+    },
+    "2": {
+      "kernel": 921,
+      "cnn": 925,
+      "fisher": 910
+    },
+    "3": {
+      "kernel": 966,
+      "cnn": 943,
+      "fisher": 948
+    },
+    "4": {
+      "kernel": 930,
+      "cnn": 942,
+      "fisher": 916
+    },
+    "5": {
+      "kernel": 992,
+      "cnn": 988,
+      "fisher": 983
+    },
+    "6": {
+      "kernel": 837,
+      "cnn": 841,
+      "fisher": 782
+    },
+    "7": {
+      "kernel": 991,
+      "cnn": 978,
+      "fisher": 982
+    },
+    "8": {
+      "kernel": 993,
+      "cnn": 994,
+      "fisher": 991
+    },
+    "9": {
+      "kernel": 976,
+      "cnn": 965,
+      "fisher": 970
+    }
+  }
+}

@@ -1,12 +1,14 @@
 # 80 行 Python 认陌生手写字，400 题答对 385 道
 
+> 这是首轮技术记录。后续压缩版、新留出题和服饰分类结果收录在[中文研究速览](README.zh-CN.md)。
+
 **InkMatch｜Omniglot 单样本识别复验与扩展研究｜2026 年 12 月 30 日**
 
 每个字只看一张范字，接下来换一种笔迹，从同一套文字的 20 个候选中找到它。InkMatch 的几何版用 80 行 Python 实现，逐题答对 385 道。加入从背景字形学到的 136 个系数和更多几何信息后，主方法答对 388 道。翁家翌公开的 CNN 在同一批题上答对 373 道。
 
 这项研究复验了[翁家翌原文](https://trinkle23897.github.io/beating-neural-nets/)里纯代码曾经落后的一项视觉任务。我们把重点放在三个问题上。用几何能不能追上这组 CNN 预测？结果是否依赖整组答案的一一对应关系？换掉范字和测试字迹后，还能认出多少？
 
-**[动手试做 400 题](explorer.html)**　·　[80 行几何实现](ink_lite.py)　·　[逐题记录](evidence/official.csv)　·　[复现方法](README.md)　·　[AI 调用说明](AI_USAGE.md)
+**[生成 400 题回放页](board.py)**　·　[80 行几何实现](ink_lite.py)　·　[逐题记录](evidence/official.csv)　·　[复现方法](README.md)　·　[AI 调用说明](AI_USAGE.md)
 
 ## 1　同一批题，少错 15 道
 

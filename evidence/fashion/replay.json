@@ -1,0 +1,10 @@
+{
+  "n": 10000,
+  "train_equations_sampled": 256,
+  "train_max_abs_residual": 0.0003928482532501443,
+  "train_rms_residual": 5.385863420627078e-05,
+  "max_abs_score_diff": 0.0008803084492683411,
+  "mean_abs_score_diff": 4.701684351170982e-05,
+  "changed_decisions": [],
+  "hits": 9501
+}

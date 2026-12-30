@@ -22,11 +22,11 @@ def build():
             assert compact["true_index0"] == r["true_index0"]
             rows.append(
                 [
-                    r["alphabet"], int(r["true_index0"]), int(compact["review"]), int(compact["pocket"]),
-                    *[
-                        int(r[k])
-                        for k in ["ink", "polynomial", "cnn", "fisher"]
-                    ],
+                    r["alphabet"],
+                    int(r["true_index0"]),
+                    int(compact["review"]),
+                    int(compact["pocket"]),
+                    *[int(r[k]) for k in ["ink", "polynomial", "cnn", "fisher"]],
                 ]
             )
     data = json.dumps([rows, images], separators=(",", ":"))

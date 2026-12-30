@@ -1,12 +1,37 @@
-# InkMatch · One-shot recognition by deformable geometry
+# InkMatch
 
-On the 400 original within-alphabet Omniglot trials, the locally frozen matcher gets **388/400** single-query decisions correct. Its geometric subroutine gets **385/400** and has a standalone 80-line Python implementation. The corresponding archived CNN and Fisher predictions from Jiayi Weng get **373/400** and **360/400**. The main method drops to **2,878/3,200** under a broader, image-disjoint resampling protocol. This package includes the failures.
+**Can a program recognize a new character after seeing one example?** InkMatch compares the geometry of two drawings, estimates how their strokes could bend to line up, and ranks candidates by the remaining differences. No neural network, pretrained features or gradient descent enters fitting or prediction. AI assisted with coding.
 
-[中文研究报告](REPORT.zh.md) · [Interactive original trials](explorer.html) · [Use from another AI](AI_USAGE.md) · [Original selection plan](plan.md) · [Per-query decisions](evidence/official.csv)
+[中文研究速览](README.zh-CN.md) · [Reusing the code](AI_USAGE.md) · [Eight-byte comparison rule](docs/POCKET.md) · [Clothing experiment](fashion/README.md) · [MIT](LICENSE)
 
-This is a local research artifact developed with a coding agent. It has no external certification or claim of a world record. The code that describes, fits and classifies glyphs uses no neural network, pretrained features, loss gradients, online service or pen trajectories. The article motivating this test and the archived comparators are external work. No CNN was trained or executed here.
+![All 400 decisions compared with Weng's archived CNN, with the score on the new split shown underneath](docs/decisions.svg)
 
-## Run
+## What held up on new drawings?
+
+| Single-query setting | Pocket | Full | Lite | Weng CNN | Weng Fisher |
+|---|---:|---:|---:|---:|---:|
+| [Original 400](evidence/pocket/official.csv) | **97.25%** | 97.00% | 96.25% | 93.25% | 90.00% |
+| [Resampled 3,200](evidence/pocket/expanded.csv) | 89.50% | **89.94%** | 87.75% | — | — |
+| [Fresh 1,880](evidence/pocket/fresh.csv) | 88.30% | **88.99%** | 85.64% | — | — |
+
+The 80-line [Lite implementation](ink_lite.py) needs no fitted file. The full method learns 136 float32 coefficients. **Pocket compresses those 544 bytes to eight** by retaining 16 signed four-bit coefficients. Code, math libraries, gallery images and the review rule are extra. Eight bytes do not encode the entire recognizer.
+
+The full matcher was fixed before the first 400-query evaluation. Pocket was developed later and revisits the first two sets. New evidence comes from 3,760 previously unused drawings in 17 alphabets. On that split Pocket loses 13 correct decisions to the full scorer. Flagging small score gaps sends 341 queries for review. Pocket gets **1,473 of the remaining 1,539 correct** (95.71% at 81.86% coverage). Review does not fix mistakes automatically.
+
+The baselines above are recounted from [Jiayi Weng's archived predictions](https://github.com/Trinkle23897/beating-neural-nets/tree/bbf62bc062c414a93d293769867ca0a9adfae2ae/four-cv-tasks) on the [original Omniglot episodes](https://github.com/brendenlake/omniglot). No global assignment constraint is used in this table. A dash means no archived comparator for that split.
+
+**Second task.** On [Fashion-MNIST](fashion/README.md), a separate reflection-invariant kernel classifier scored 9,501/10,000 (95.01%). Weng's archived CNN got 9,477 and Fisher got 9,361. The paired difference of 24 images versus the CNN is inconclusive (two-sided exact McNemar p = 0.254). The clothing system has a much larger memory footprint. Neither experiment establishes a world record or general superiority over neural networks.
+
+## Try it without compiling
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 recognize.py example/pocket.json
+```
+
+To process your own symbols, replace the gallery paths and the query paths in the [sample request](example/pocket.json). For a guided walk through the 400 original questions, run `python3 board.py` and open the generated `explorer.html` locally. It reads the archived decisions and fetches only the pinned task images.
+
+## Run the glyph study
 
 The recorded environment used Python 3.13.5 on Apple silicon, Apple clang 21 and an 8-worker batch configuration. Build on macOS or Linux with a C++17 compiler. The Lite implementation does not require compilation. From this folder run the following.
 
@@ -16,12 +41,14 @@ python3 -m venv .venv
 python3 -m pip install -r requirements.txt
 python3 verify.py
 python3 audit_followups.py
+python3 audit_release.py
 python3 build.py
 python3 -m unittest discover -s tests -v
 python3 recognize.py example/request.json
+python3 recognize.py example/pocket.json
 ```
 
-The bundled example should return **gate**. The offline audit checks the frozen input digests, recomputes the assignment and single predictions from both sets of internal scores, and counts all archived decisions. It does not download the original archive. For a fresh reproduction, leave assertions enabled and run the following.
+The full example should return **gate**. The Pocket batch should give **gate** then **diamond**. The offline audit checks the frozen input digests, recomputes the assignment and single predictions from both sets of internal scores, and counts all archived decisions. It does not download the original archive. For a fresh reproduction, leave assertions enabled and run the following.
 
 ```sh
 python3 check_lite.py
@@ -33,13 +60,17 @@ python3 score.py expanded
 python3 redraw.py
 python3 control.py
 python3 fit.py
+python3 fit_pocket.py
+python3 pocket_eval.py official
+python3 pocket_eval.py fresh
+python3 pocket_eval.py expanded
 ```
 
 The first data access needs curl and a network connection unless the files listed in [sources.json](sources.json) already exist in `.data` or the directory named by `INK_DATA`. Every input is SHA-256 checked. Fresh predictions and summaries default to `rerun/`, fitting to `refit/`. The recognizer reads the bundled `metric.f32`. Test a refit by copying that file from `refit/` into a **separate** checkout and rerunning predict and score there. The selection checksum is specific to the bundled version. Compare per-query decisions before comparing floats across CPUs. The C++ build enables fast math.
 
 To inspect just the no-weight variant, take [ink_lite.py](ink_lite.py) and see [AI_USAGE.md](AI_USAGE.md). To reconstruct the interactive page from the archived CSV and original PNGs, run `python3 board.py`. The board displays stored decisions. It cannot process a new image. The Python interface can.
 
-## From ink to one decision
+## From ink to one decision in the original full matcher
 
 1. Threshold each grayscale image at 128. Thin foreground strokes, normalize their position and extent, then choose 88 skeleton sites by farthest-point sampling. Repeat points cyclically if necessary.
 2. Around each site, accumulate soft direction histograms with 12 sectors at three radii. Use the square roots of normalized counts. Compare points using squared position differences and the three squared histogram distances with relative weights 1, 0.35 and 0.10.
@@ -47,7 +78,7 @@ To inspect just the no-weight variant, take [ink_lite.py](ink_lite.py) and see [
 4. The main scorer adds global shape statistics, direction and crossing measures, smoothed displacements, and other residual summaries for 68 raw comparisons per pair. Compress positive distances logarithmically. For each reference, concatenate its mean transformed comparison with all *other references*. The resulting 136-dimensional comparison sees one query and the gallery only. The gallery comparison is cached.
 5. On background data solve a regularized Fisher discriminant using all incorrect pairs. For each query keep its three closest incorrect candidates under that first solution. Solve again using those hard negatives. In both solves use the sum of within-group covariances with diagonal loading 0.1 and the mean difference as the right hand side. Ship the second solution as 136 little-endian float32 numbers, 544 bytes. Code, libraries, instance-specific alignments and reference images are additional. Lowest cost wins.
 
-## Study design and provenance
+## Original study design and provenance
 
 - Fitting used 9,360 distinct file paths from 26 background alphabets with at least 20 classes. Each alphabet supplied nine 20-way episodes. The five alphabet-grouped development folds informed engineering choices. Their scores are development estimates. Tree embeddings, smoother variants and tree classifiers were explored before selection. No search over the final 400 scores chose the main method.
 - The local plan and file hashes were written before the official predictions. [selection.sha256](evidence/selection.sha256) is an integrity record, with a local machine timestamp. It provides no third-party timestamp or formal preregistration. The primary comparator and analysis were chosen with aggregate baseline accuracies already known.
@@ -61,11 +92,11 @@ To inspect just the no-weight variant, take [ink_lite.py](ink_lite.py) and see [
 
 The use of spatial distributions and deformable matching has a long history, including [Belongie, Malik and Puzicha, 2002](https://doi.org/10.1109/34.993558). The evaluation follows [Lake et al.'s within-alphabet challenge](https://www.cs.princeton.edu/~bl8144/papers/LakeEtAlOmniglotProgress.pdf). Compare also [Learning from one and only one shot](https://www.nature.com/articles/s44387-025-00017-7) and [Polis and Ilin on relational matching](https://acris.aalto.fi/ws/portalfiles/portal/87261494/A_Relational_Model_for_One_Shot_Classification_of_Images_and_Pen_Strokes.pdf). This project investigates a specific alternative to [Weng's published experiment](https://trinkle23897.github.io/beating-neural-nets/). It does not establish historical priority or superiority over neural approaches generally.
 
-Original task images in the offline explorer are credited to Brenden Lake, Ruslan Salakhutdinov and Joshua Tenenbaum. Data and comparator materials retain their authors' terms. No publication, external release or license grant has been made on the user's behalf.
+Original program code is available under the [MIT license](LICENSE), copyright 2026 ArtificialZeng. See [credits and third-party terms](NOTICE.md).
 
 ## More files
 
-- [Short Chinese article](NEWS.zh.md) and [offline quiz](explorer.html)
+- [Short Chinese article](NEWS.zh.md) and [quiz generator](board.py)
 - [Post-hoc query redraws](evidence/redraw.json) and [fixed-query reference swap](evidence/control.json)
 - [Environment comparison](evidence/repeatability.json), [order permutation](evidence/permutation.txt) and [geometric implementation check](evidence/lite_check.txt)
 
